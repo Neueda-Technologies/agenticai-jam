@@ -11,7 +11,7 @@ In this final challenge, you have been tasked with creating an app from scratch,
 - Solves a real-world business and development workflow problem
 - Demonstrates collaboration between Business Analysts and Developers
 - Converts business requirements, rules, or workflows into actionable engineering outcomes
-- Provide clear, traceable, and actionable outputs for both technical and business stakeholders
+- Provides clear, traceable, and actionable outputs for both technical and business stakeholders
 - Demonstrates reasoning beyond simple code generation, such as validation, analysis, optimization, migration, risk identification, or decision support
 - Preserve and validate business intent while improving implementation quality
 - Your ides Can be realistically adopted within your team’s delivery lifecycle
