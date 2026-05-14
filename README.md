@@ -70,7 +70,7 @@ This challenge involves the same app as challenge 1. There are no tests however,
 ### Challenge 3 - [Find and Fix a Bug](challenges/find-and-fix-a-bug/README.md)
 This application has a bug in it. Your task is to find the bug and fix it!
 
-**200 points**
+**300 points**
 
 ### Challenge 4 - [Upgrade Required](challenges/upgrade-required/readme.md)
 This application was last touched in 2021 and is using an old version of the software. Can you upgrade it to the latest version?
@@ -80,17 +80,17 @@ This application was last touched in 2021 and is using an old version of the sof
 ### Challenge 5 - [Improve Performance](challenges/improve-performance/Readme.md)
 This application is slow and inefficient. Your task is to improve the performance of the application.
 
-**200 points**
+**300 points**
 
 ### Challenge 6 - [Fix an Unresponsive Website](challenges/fix-an-unresponsive-website/README.md)
 This is a problematic React application. It has a dodgy menu option. Can you sort it out?
 
-**300 points**
+**400 points**
 
 ### Challenge 7 - [Upgrade Required](challenges/upgrade-required/readme.md)
 This is an old Perl app that needs to be upgraded to Python. Can you take on the challenge with the help of AI?
 
-**500 points**
+**400 points**
 
 ## Afternoon JAM Session
 
