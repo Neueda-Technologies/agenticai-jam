@@ -25,16 +25,16 @@ In this final challenge, you have been tasked with creating an app from scratch,
 ## App development
 - Once you have created the agent and skill, test them by attempting to build a real app, or proof of concept.
 
+## BAs should contribute by:
+- Take a central role in helping to set the requirements
+- Work out what agents and skills to create in order for this app to be up to the standards required in the Firm
+- Consider using plan mode and other capabilities to create requirements, project specs and features
+
 ## Developers should contribute by:
 - Implementing the Skill/Agent logic and integrations
 - Building automation, analysis, refactoring, testing, or orchestration capabilities
 - Integrating Copilot Agent Mode, Skills, APIs, or tooling into the workflow
 - Ensuring technical correctness, scalability, and usability
-
-## BAs should contribute by:
-- Take a central role in helping to set the requirements
-- Work out what agents and skills to create in order for this app to be up to the standards required in the Firm
-- Consider using plan mode and other capabilities to create requirements, project specs and features
 
 ## Judging Criteria
 - Business impact and usability
